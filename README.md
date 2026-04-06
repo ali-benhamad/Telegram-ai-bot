@@ -2,7 +2,7 @@
 
 # 🤖 Telegram AI Bot
 
-**A production-oriented, AI-powered Telegram chatbot with multi-model support, conversation memory, and rate limiting.**
+**Modular AI-powered Telegram chatbot with context memory, multi-model support, rate limiting, and Docker deployment.**
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Test%20Me%20Here-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Aben_ia_bot)
 [![CI/CD](https://img.shields.io/github/actions/workflow/status/ali-benhamad/Telegram-ai-bot/ci.yml?branch=main&label=CI&logo=github&style=for-the-badge)](https://github.com/ali-benhamad/Telegram-ai-bot/actions)
