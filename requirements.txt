@@ -1,0 +1,11 @@
+# Telegram AI Bot — Dependencies
+# Python 3.11+
+
+# Telegram Bot Framework (async, v20+)
+python-telegram-bot==21.6
+
+# Async HTTP client (for OpenRouter API)
+httpx==0.27.2
+
+# Environment variable management
+python-dotenv==1.0.1
