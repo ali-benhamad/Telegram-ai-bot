@@ -7,7 +7,7 @@ and provides global settings for rate limiting, conversation history, etc.
 
 import os
 import sys
-from dataclasses import dataclass, field
+from dataclasses import dataclass
 from dotenv import load_dotenv
 
 load_dotenv()

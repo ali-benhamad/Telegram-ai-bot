@@ -5,7 +5,6 @@ Initializes all services, registers handlers, and starts the bot
 using long polling. Gracefully shuts down on SIGINT/SIGTERM.
 """
 
-import asyncio
 
 from telegram.ext import (
     Application,
